@@ -1,0 +1,30 @@
+<div class="chat-container" *ngIf="joined">
+  <!-- <h2>Circle Chat - {{ username }}</h2>
+
+  <div class="chat-box" #chatBox>
+    <div *ngFor="let msg of messages" 
+         class="message" 
+         [ngClass]="{'my-message': msg.user === username, 'other-message': msg.user !== username}">
+      <span class="user" [style.color]="getUserColor(msg.user)">
+        {{ msg.user }}
+      </span><br>
+      <span class="time">[{{ msg.time }}]</span><br>
+     <span class="text">
+    {{ msg.text || (msg.image ? '[Image]' : (msg.stickerId ? '[Sticker]' : '')) }}
+  </span>
+    </div>
+
+    <div *ngIf="typingUsers.length > 0" class="typing-indicator">
+      {{ typingUsers.join(', ') }} is typing...
+    </div>
+  </div>
+
+  <div class="input-area">
+    <input #msgInput 
+           type="text" 
+           [(ngModel)]="message" 
+           (input)="onMessageInput()" 
+           placeholder="Type a message..." />
+    <button (click)="sendMessage()">Send</button>
+  </div> -->
+</div>

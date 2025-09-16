@@ -1,0 +1,24 @@
+<div style="width: 100%;text-align: right;">
+<img src= "../../../assets/logo/logo.png" class="logo">
+</div> 
+
+<!-- Logged-in User -->
+<div *ngIf="loggedUser" class="logged-user-container" style="color:rgb(18,215,239)">
+  <div class="logged-user">
+    <img *ngIf="loggedUser.profilePic" [src]="loggedUser.profilePic" alt="Profile" width="80" height="80" style="border-radius:50%; margin-bottom:8px;" />
+    <div>Welcome, {{ loggedUser.id }}</div>
+  </div>
+  <div style="margin-top: 40px;">
+  <div class="menu">
+    <div class="menu-item"style="background: #091020; cursor: not-allowed; ;"><span class="text">Status</span><span class="emoji">🟢</span></div>
+    <div class="menu-item" (click)="chat()"><span class="text" >Chat</span><span class="emoji">💬</span></div>
+    <div class="menu-item"style="background: #091020;cursor: not-allowed;"><span class="text">Groceries</span><span class="emoji">🛒</span></div>
+    <div class="menu-item"style="background: #091020;cursor: not-allowed;"><span class="text"  >Todo</span><span class="emoji">✅</span></div>
+  </div>
+</div>
+   
+  <!-- Upload New Image -->
+  <!-- <input type="file" (change)="onImageSelected($event)" />
+
+  <button class="logout-btn" (click)="logout()">Logout</button> -->
+</div>

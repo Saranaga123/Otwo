@@ -1,0 +1,39 @@
+.logo{
+    height:60px
+}
+.logged-user{
+    width: 100%;
+    text-align: right;
+}
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between; /* text left, emoji right */
+  align-items: center;
+  color: #fff;
+  font-weight: 600;
+  font-size: 18px;
+  padding: 16px;
+  border-radius: 12px;
+  background: #0a0f3b;
+  cursor: pointer;
+  transition: 0.3s all;
+  box-shadow: 0 0 1px rgba(18,215,239,0.2), 0 0 8px rgba(248,45,241,0.2);
+}
+
+.menu-item:hover {
+  background: linear-gradient(90deg, rgb(248,45,241), rgb(18,215,239));
+  box-shadow: 0 0 12px rgba(248,45,241,0.4), 0 0 12px rgba(18,215,239,0.4);
+  transform: scale(1.05);
+}
+
+.emoji {
+  font-size: 22px; /* slightly larger */
+}

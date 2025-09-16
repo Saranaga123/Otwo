@@ -1,0 +1,36 @@
+<div class="main-background "> 
+    
+ <img src= "../../../assets/logo/logo.png" class="logo">
+ <div class="contentbox">
+    <span style="font-size: 40px;">
+        O<span style="color:rgb(248, 45, 241);">Two</span> 
+    </span><br>
+    <span  style="font-size: 15px;"> 
+       Two loops.  
+    </span>
+    <span style="color:rgb(248, 45, 241);font-size: 15px;"> 
+        One bond.
+    </span> 
+
+         
+ </div>
+<div class="login-container" *ngIf="!loggedUser"> 
+  <input [(ngModel)]="loginUsername" placeholder="Username" />
+  <input [(ngModel)]="loginPassword" placeholder="Password" type="password" />
+
+  <div *ngIf="error" class="error-msg">{{ error }}</div>
+
+  <button (click)="login()">Login</button>
+</div>
+ 
+<div *ngIf="loggedUser" class="logged-user-container">
+  <div class="logged-user" (click)="userClick()">
+    Welcome, {{ loggedUser }}
+  </div> 
+</div>
+<div *ngIf="loggedUser" class="logged-user-container">
+   
+  <button class="logout-btn" (click)="logout()">Logout</button>
+</div>
+
+</div>
